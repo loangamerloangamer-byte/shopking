@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Janoon Snacks Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: black;
+            color: gold;
+            padding: 20px;
+            font-size: 24px;
+        }
+
+        .product {
+            background: white;
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .price {
+            font-size: 20px;
+            color: green;
+            margin: 10px 0;
+        }
+
+        button {
+            background: gold;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Janoon Snacks Shop
+</header>
+
+<div class="product">
+    <h2>Janoon</h2>
+    <p class="price">Price: 10 Rs</p>
+    <button onclick="orderNow()">Order Now</button>
+</div>
+
+<script>
+function orderNow() {
+    alert("Thank you for ordering Janoon Snacks!");
+}
+</script>
+
+</body>
+</html>
